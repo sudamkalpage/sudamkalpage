@@ -6,7 +6,7 @@ Name & Resgination
 <h4 align="center">Associate Technical Lead @ Cut+Dry | Computer Engineering Graduate</h
 
 
-                                               
+                                             
 <!---
 Overall Stats Dashboard
 --> 
